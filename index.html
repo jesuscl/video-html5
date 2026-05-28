@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica - Plataformas de publicación y distribución</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            text-align: center;
+            background: #f0f0f0;
+        }
+        video {
+            width: 100%;
+            max-width: 800px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .info {
+            margin-top: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Práctica - Plataformas de publicación y distribución</h1>
+    <h2>Jesús Calvo López</h2>
+    
+    <video 
+        width="800" 
+        controls 
+        autoplay 
+        muted 
+        loop>
+        <!-- Múltiples formatos: el navegador elige el primero que puede reproducir -->
+        <source src="video-x265.mp4" type="video/mp4">
+        <source src="video-x264.mp4" type="video/mp4">
+        <!-- Texto de fallback para navegadores muy antiguos -->
+        Tu navegador no soporta la etiqueta video de HTML5.
+        <a href="video-x264.mp4">Descarga el vídeo aquí</a>
+    </video>
+    
+    <div class="info">
+        <p>Ejercicion 1: Vídeo en HTML5 con soporte multi-navegador (MP4 + HEVC)</p>
+    </div>
+</body>
+</html>
